@@ -1,0 +1,38 @@
+# Unreal Engine generated files
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.vscode/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+*.user
+
+# Cooked content
+CookedAssets/
+__ExternalActors__/
+__ExternalObjects__/
+
+# Crash dumps
+Crash/
+
+# Compiled source
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.ilk
+
+# Misc
+Thumbs.db
+.DS_Store
+*.log
